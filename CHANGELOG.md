@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Add "About" item to the Settings tray menu.
+
 ## 1.0.0
 
 - Hide unselected desktop icons and restore them with their exact positions.

@@ -16,8 +16,8 @@ using Microsoft.Win32;
 [assembly: System.Reflection.AssemblyProduct("Desktop Icons Hider")]
 [assembly: System.Reflection.AssemblyCompany("Desktop Icons Hider contributors")]
 [assembly: System.Reflection.AssemblyCopyright("Copyright © 2026 Desktop Icons Hider contributors")]
-[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.0.1.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.0.1.0")]
 
 namespace DesktopIconsHider
 {
