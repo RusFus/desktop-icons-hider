@@ -1,0 +1,10 @@
+# Build output
+*.exe
+*.pdb
+
+# Local preview files
+_preview/
+
+# OS junk
+Thumbs.db
+desktop.ini
