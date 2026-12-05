@@ -1,6 +1,6 @@
 # Desktop Icons Hider
 
-A small Windows utility that hides unselected desktop icons before video recording or screenshots, and restores them to their exact original positions afterwards. Checked icons stay on the desktop.
+A small Windows utility that temporarily hides desktop icons before recording video or taking screenshots, then restores them to their original positions. Chosen icons stay on the desktop.
 
 **[Русская версия ниже ↓](#скрытие-ярлыков)**
 
@@ -74,7 +74,7 @@ The script extracts `icon.ico` from `shell32.dll` (index 94) and builds both `С
 
 # Скрытие ярлыков
 
-Небольшая утилита для Windows, которая прячет невыбранные значки рабочего стола перед записью видео или скриншотами и возвращает их на прежние места. Отмеченные галочками значки остаются на рабочем столе.
+Небольшая утилита для Windows, которая скрывает на время значки рабочего стола перед записью видео или созданием скриншотов, а затем восстанавливает их в исходное положение. Выбранные значки остаются на рабочем столе.
 
 ![Главное окно (русский)](docs/screenshot-ru.png)
 
