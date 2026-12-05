@@ -23,8 +23,8 @@ A small Windows utility that hides unselected desktop icons before video recordi
 
 Grab the latest exe from the [Releases](../../releases) page:
 
-- `DesktopIconsHider.exe` — English file name
-- `Скрытие ярлыков.exe` — Russian file name (same program)
+- `DesktopIconsHider.exe` - English file name
+- `Skrytie-yarlykov.exe` - the same program; GitHub does not accept Cyrillic asset names, so the Russian file name is transliterated (feel free to rename it to `Скрытие ярлыков.exe` after download)
 
 Windows may warn about an unknown publisher because the exe is not code-signed. Click **More info → Run anyway**.
 
@@ -95,8 +95,8 @@ The script extracts `icon.ico` from `shell32.dll` (index 94) and builds both `С
 
 Готовый exe — на странице [Releases](../../releases):
 
-- `Скрытие ярлыков.exe` — русское имя файла
-- `DesktopIconsHider.exe` — английское имя (та же программа)
+- `DesktopIconsHider.exe` — английское имя файла
+- `Skrytie-yarlykov.exe` — та же программа; GitHub не принимает кириллические имена ассетов, поэтому русское имя транслитерировано (после скачивания можно переименовать в `Скрытие ярлыков.exe`)
 
 Windows может предупредить о неизвестном издателе: файл не подписан цифровой подписью. Нажмите **«Подробнее» → «Выполнить в любом случае»**.
 
