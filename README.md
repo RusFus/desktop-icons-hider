@@ -4,8 +4,6 @@ A small Windows utility that temporarily hides desktop icons before recording vi
 
 **[Русская версия ниже ↓](#скрытие-ярлыков)**
 
-![Main window (English)](docs/screenshot-en.png)
-
 ## Features
 
 - Check icons to keep them; everything unchecked is hidden.
