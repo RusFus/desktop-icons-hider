@@ -1909,6 +1909,7 @@ namespace DesktopIconsHider
         private readonly ToolStripMenuItem trayLanguageItem;
         private readonly ToolStripMenuItem trayRussianItem;
         private readonly ToolStripMenuItem trayEnglishItem;
+        private readonly ToolStripMenuItem trayAboutItem;
         private readonly Icon iconVisible;
         private readonly Icon iconHidden;
         private readonly Icon formIcon;
@@ -2036,6 +2037,11 @@ namespace DesktopIconsHider
 
             traySettingsItem = new ToolStripMenuItem(Loc.T("Настройки", "Settings"));
             traySettingsItem.DropDownItems.Add(trayLanguageItem);
+
+            trayAboutItem = new ToolStripMenuItem(Loc.T("О программе", "About"));
+            trayAboutItem.Click += delegate { ShowAbout(); };
+            traySettingsItem.DropDownItems.Add(new ToolStripSeparator());
+            traySettingsItem.DropDownItems.Add(trayAboutItem);
 
             trayRussianItem.Checked = !Loc.English;
             trayEnglishItem.Checked = Loc.English;
@@ -2683,6 +2689,7 @@ namespace DesktopIconsHider
             trayExitItem.Text = Loc.T("Выход", "Exit");
             traySettingsItem.Text = Loc.T("Настройки", "Settings");
             trayLanguageItem.Text = Loc.T("Язык", "Language");
+            trayAboutItem.Text = Loc.T("О программе", "About");
             trayRussianItem.Checked = !englishUi;
             trayEnglishItem.Checked = englishUi;
             refreshButton.Text = Loc.T("Обновить список", "Refresh list");
@@ -2690,6 +2697,25 @@ namespace DesktopIconsHider
 
             UpdateSelectionLabel();
             UpdateUi();
+        }
+
+        private void ShowAbout()
+        {
+            string text =
+                "Desktop Icons Hider " + Application.ProductVersion + Environment.NewLine +
+                Environment.NewLine +
+                Loc.T(
+                    "Небольшая утилита для Windows, которая скрывает на время значки рабочего стола перед записью видео или созданием скриншотов, а затем восстанавливает их в исходное положение. Выбранные значки остаются на рабочем столе.",
+                    "A small Windows utility that temporarily hides desktop icons before recording video or taking screenshots, then restores them to their original positions. Chosen icons stay on the desktop.") +
+                Environment.NewLine + Environment.NewLine +
+                Loc.T("Лицензия: MIT", "License: MIT") + Environment.NewLine +
+                "https://github.com/RusFus/desktop-icons-hider";
+
+            MessageBox.Show(
+                text,
+                Loc.T("О программе", "About"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         private void SetStatus(string text, Color color)
